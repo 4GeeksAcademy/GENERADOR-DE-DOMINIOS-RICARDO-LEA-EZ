@@ -9,12 +9,11 @@ for (let p of pronoun) {
   for (let a of adj) {
     for (let n of noun) {
       for (let ext of extensions) {
-        let dominio = `${p}${a}${n}${ext}`;
-        console.log("Dominio generado:", dominio); 
         let item = document.createElement("li");
-        item.textContent = dominio;
+        item.textContent = `${p}${a}${n}${ext}`;
         lista.appendChild(item);
       }
     }
   }
 }
+
